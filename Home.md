@@ -38,3 +38,6 @@ We implicitly assume that a random attendee would be highly interested in one to
 
 ### Number of components for LSA
 
+### Weight of relevant and non-relevant documents for Rocchio algorithm
+
+### Algorithm comparison
