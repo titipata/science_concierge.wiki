@@ -41,25 +41,25 @@ We implicitly assume that a random attendee would be highly interested in one to
 
 We vary number of LSA components, randomly select one abstract/poster and then find average first 10 human curated topic distance. Below, we plot number of SVD components vs. performance of the algorithm to capture human curated topics.
 
-<a href="url"><img src="https://raw.githubusercontent.com/titipata/science_concierge/master/presentation/images/performance_vs_components.png" align="center" width="300px" ></a>
+<a href="url"><img src="https://raw.githubusercontent.com/titipata/science_concierge/master/presentation/images/performance_vs_components.png" align="center" width="400px" ></a>
 
 
 ### Weight of relevant and non-relevant documents for Rocchio algorithm
 
 The experiment this time is done by liking one poster from a random topic and voting as non-relevant a poster from a different topic. We performed three experiments where we tested three distances of the non-relevant voted posters: distance 1 (1 subdivision away), distance 2 (in a difference subarea), and distance 3 (in a different area of study). The best combination of parameters for non-relevant posters that are away is `alpha=1.8` and `beta=0`. 
 
-<a href="url"><img src="https://raw.githubusercontent.com/titipata/science_concierge/master/presentation/images/alpha_beta_relation_plot.png" align="center" width="300px" ></a>
+<a href="url"><img src="https://raw.githubusercontent.com/titipata/science_concierge/master/presentation/images/alpha_beta_relation_plot.png" align="center" width="800px" ></a>
 
 ### Algorithm comparison
 
-We compare the performance of our algorithm against common alternatives. We do the following simulation to estimate their performances. For each run of a simulation, we pick a poster at random and vote it as relevant. Then, we ask the algorithm to suggest ten posters based on that vote. We compute the average distance in human curated topic space between the suggestions and the liked poster. We then vote for another poster randomly selected from the same human curated topic as the first poster. 
+**The more votes, the better.** We compare the performance of our algorithm against common alternatives. We do the following simulation to estimate their performances. For each run of a simulation, we pick a poster at random and vote it as relevant. Then, we ask the algorithm to suggest ten posters based on that vote. We compute the average distance in human curated topic space between the suggestions and the liked poster. We then vote for another poster randomly selected from the same human curated topic as the first poster. 
 
 Suggestions using keywords perform significantly better than random suggestions and keywords. Moreover, we found that Science Concierge improves with votes significantly faster than the keyword model. See plot below.
 
-<a href="url"><img src="https://raw.githubusercontent.com/titipata/science_concierge/master/presentation/images/performance_vs_votes.png" align="center" width="300px"></a>
+<a href="url"><img src="https://raw.githubusercontent.com/titipata/science_concierge/master/presentation/images/performance_vs_votes.png" align="center" width="500px"></a>
 
 
 **Relationship between human curated distance and topic distance induced by the keyword and Science Concierge models** 
 Ideally, we want distances between documents induced by an algorithm to closely match the distances induced by human curated topics. We found that the Spearman rank correlation between these measures was significantly positive for both models (`p < 0.0001`) and that the correlation of the Science Concierge model (`rho=0.442`) was significantly higher than the correlation of the keyword model (`rho=0.164`), `p < 0.001`.
 
-<a href="url"><img src="https://raw.githubusercontent.com/titipata/science_concierge/master/presentation/images/human_vs_topic_distance.png" align="center" width="300px" ></a>
+<a href="url"><img src="https://raw.githubusercontent.com/titipata/science_concierge/master/presentation/images/human_vs_topic_distance.png" align="center" width="500px" ></a>
