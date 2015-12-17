@@ -2,6 +2,7 @@
 
 Human curated topic in each section (corresponded to the experiment also) ranging from section A to G.
 
+### Section A
 ```
 A.01.a.	Proliferation: Self-renewal and cell cycle
 A.01.b.	Proliferation: Molecular mechanisms
@@ -33,6 +34,10 @@ A.08.a.	Evolution of developmental mechanisms
 A.09.a.	Animal models
 A.09.b.	Human imaging
 A.09.c.	Mechanisms of vulnerability
+```
+
+### Section B
+```
 B.01.a.	Amino acids
 B.01.b.	Monoamines
 B.01.c.	Acetylcholine
@@ -90,6 +95,10 @@ B.11.b.	Astrocytes: Cell biology
 B.11.c.	Oligodendrocytes
 B.11.d.	Glia-neuron Interactions
 B.11.e.	In vivo approaches
+```
+
+### Section C
+```
 C.01.a.	Brain wellness
 C.01.b.	Metabolism and energetics
 C.02.a.	Physiological functions and processing of APP and APP metabolites
@@ -249,6 +258,10 @@ C.20.a.	Acute therapy
 C.21.a.	Stroke recovery: Pharmacological approaches to therapy
 C.21.b.	Stroke recovery: Non-pharmacological approaches to therapy
 C.21.c.	Stroke imaging and diagnostic studies
+```
+
+### Section D
+```
 D.01.a.	Olfactory receptor cells and transduction
 D.01.b.	Olfactory coding: Second order regions (olfactory bulb and antennal lobe)
 D.01.c.	Olfaction: Higher-order circuits
@@ -369,6 +382,10 @@ D.19.a.	Comparative anatomy and Evolution
 D.20.a.	Respiratory regulation: Central respiratory chemoreception
 D.20.b.	Respiratory regulation: Respiratory rhythm and pattern generation
 D.20.c.	Respiratory regulation: Hypoxia and obstructive sleep apnea
+```
+
+### Section E
+```
 E.01.a.	HPG axis: GnRH cells and gonadotrophins
 E.01.b.	HPG axis: Neural control
 E.01.c.	Neuroendocrine anatomy and physiology
@@ -412,6 +429,10 @@ E.09.a.	Energy metabolism
 E.09.b.	Blood flow
 E.09.c.	Blood brain barrier
 E.09.d.	Functional imaging
+```
+
+### Section F
+```
 F.01.a.	Perception and imagery
 F.01.b.	Human learning: Perceptual and spatial learning
 F.01.c.	Human learning: Motor and sequence learning
@@ -480,6 +501,11 @@ F.04.a.	Sensory and motor systems
 F.04.b.	Vocal/social communication: Avian
 F.04.c.	Vocal/social communication: Non-avian
 F.04.d.	Seasonal and sex differences
+```
+
+### Section G
+
+```
 G.01.a.	Molecular/biochemical techniques
 G.01.b.	Genetic techniques
 G.02.a.	Genomics, proteomics, and systems biology
