@@ -14,6 +14,8 @@ Here we represent workflow of Science Concierge. We can provide only list of abs
 
 <a href="url"><img src="https://raw.githubusercontent.com/titipata/science_concierge/master/article/figures/algorithm_flow.png" align="center" width="500px" ></a>
 
+For section C, you can see all the topic presented in SfN from this [Wiki page]( https://github.com/titipata/science_concierge/wiki/Topic-in-SfN-2015)
+
 ```python
 import numpy as np
 import pandas as pd
