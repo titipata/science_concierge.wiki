@@ -1,6 +1,6 @@
-## Here is topic of each section in SfN 2015
+## Topic of each section in SfN 2015
 
-Ranging from A to G
+Human curated topic in each section (corresponded to the experiment also) ranging from section A to G.
 
 ```
 A.01.a.	Proliferation: Self-renewal and cell cycle
